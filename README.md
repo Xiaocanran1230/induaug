@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.python.org/"><img alt="Python 3.9+" src="https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white"></a>
+  <a href="https://github.com/Xiaocanran1230/induaug/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Xiaocanran1230/induaug/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="Apache-2.0 license" src="https://img.shields.io/badge/license-Apache--2.0-7D4698"></a>
   <img alt="status: alpha" src="https://img.shields.io/badge/status-alpha-F59E0B">
   <img alt="gold set isolation" src="https://img.shields.io/badge/leakage-gold--set%20isolated-10B981">
