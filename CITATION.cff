@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If InduAug supports your research, please cite the software."
+title: "InduAug: Evidence-driven industrial data augmentation"
+type: software
+authors:
+  - name: "InduAug contributors"
+version: 0.1.0
+date-released: 2026-08-15
+license: Apache-2.0
+repository-code: "https://github.com/Xiaocanran1230/induaug"
+keywords:
+  - industrial AI
+  - data augmentation
+  - few-shot learning
+  - defect detection
+  - diffusion transformer

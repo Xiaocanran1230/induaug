@@ -1,0 +1,48 @@
+project:
+  name: induaug
+  seed: 3407
+
+gate:
+  accept_threshold: 0.72
+  review_threshold: 0.55
+  minimum_mask_pixels: 12
+  minimum_label_iou: 0.80
+  near_duplicate_similarity: 0.985
+  weights:
+    process: 0.18
+    geometry: 0.16
+    seam: 0.16
+    contrast: 0.12
+    label: 0.16
+    novelty: 0.10
+    coverage: 0.07
+    utility: 0.05
+
+active_loop:
+  error_weights:
+    false_negative: 1.00
+    false_positive: 0.65
+    low_confidence: 0.50
+    out_of_distribution: 0.85
+  dbscan_eps: 1.30
+  dbscan_min_samples: 2
+  maximum_synthetic_ratio: 0.60
+  fuse_drop_points: 1.0
+  fuse_consecutive_rounds: 2
+
+ontology:
+  version: example-v1
+  defects:
+    scratch:
+      allowed_materials: [steel, aluminum]
+      allowed_processes: [stamping, coating]
+      allowed_parts: [outer_panel]
+      allowed_locations:
+        - [0.05, 0.05, 0.95, 0.95]
+      area_fraction_range: [0.0005, 0.20]
+      severity_range: [0.0, 1.0]
+    pit:
+      allowed_materials: [steel]
+      allowed_processes: [rolling, coating]
+      area_fraction_range: [0.0002, 0.12]
+      severity_range: [0.0, 0.9]

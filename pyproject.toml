@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "induaug"
+version = "0.1.0"
+description = "Leakage-safe few-shot industrial defect generation, trusted gating, and active augmentation."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.9"
+authors = [{name = "InduAug contributors"}]
+keywords = ["industrial-ai", "data-augmentation", "few-shot", "defect-detection", "diffusion"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "License :: OSI Approved :: Apache Software License",
+]
+dependencies = [
+  "numpy>=1.24",
+  "Pillow>=10",
+  "PyYAML>=6",
+  "scipy>=1.10",
+  "scikit-learn>=1.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/Xiaocanran1230/induaug"
+Documentation = "https://github.com/Xiaocanran1230/induaug/tree/main/docs"
+Issues = "https://github.com/Xiaocanran1230/induaug/issues"
+
+[project.optional-dependencies]
+model = ["torch>=2.2"]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.10"]
+
+[project.scripts]
+induaug = "induaug.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+extend-exclude = ["build", "dist"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]
